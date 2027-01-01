@@ -3,3 +3,4 @@ src
 *.md
 tsconfig.json
 copyAssets.js
+bunfig.toml
